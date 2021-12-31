@@ -4,3 +4,5 @@ Assumptions:
 * Available on every view model
 
 Outcomes: Quickly access different features of the app 
+
+### The navigation bar will consist of 4 different components and a Hamburger Menu:
