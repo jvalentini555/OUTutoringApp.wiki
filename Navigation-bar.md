@@ -5,4 +5,8 @@ Assumptions:
 
 Outcomes: Quickly access different features of the app 
 
-### The navigation bar will consist of 4 different components and a Hamburger Menu:
+### The navigation bar will consist of 4 different components
+* Hamburger Menu
+* Title of the view model of the page (My schedule, Overall schedule, etc.)
+* Search bar
+* Login button/profile menu
